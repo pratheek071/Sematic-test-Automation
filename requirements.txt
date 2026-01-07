@@ -1,0 +1,19 @@
+# Core Framework
+streamlit>=1.32.0
+crewai>=0.28.0
+crewai-tools>=0.1.6
+python-dotenv==1.0.0
+
+# FastAPI Backend
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# BDD & Testing
+behave>=1.2.6
+selenium>=4.18.1
+allure-behave>=2.13.0
+
+# Utilities
+pydantic>=2.6.1
+requests>=2.31.0

@@ -1,0 +1,83 @@
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test Results & Reports
+test_results/
+*.html
+*.json
+!package.json
+!package-lock.json
+allure-results/
+allure-report/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Feature Files (generated)
+features/*.feature
+!features/string.feature  # Keep example if needed
+
+# Step Files (generated)
+features/steps/*_steps.py
+!features/steps/__init__.py
+!features/steps/string_steps.py  # Keep example if needed
+
+# Task Storage
+task_storage.json
+
+# Allure Binary (if included)
+allure/
